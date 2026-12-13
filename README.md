@@ -22,6 +22,7 @@
 * [Side Project Club](https://www.sideprojectclub.com) – Friendly Slack community for creators.
 * [CoFoundersLab](https://cofounderslab.com) – Connect with co-founders and startup teams.
 * [Untapped Founders](https://untappedfounders.org) – Peer group for underrepresented founders.
+* [Creditable](https://creditable.vc/refer) – Builders can apply privately and request the same cohort. The optional partnership proposes 7% equity under a separate agreement.
 
 ---
 
