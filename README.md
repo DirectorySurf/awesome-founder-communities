@@ -46,6 +46,7 @@
 * [r/MicroSaaS](https://www.reddit.com/r/MicroSaaS/) – Community around small SaaS businesses.
 * [r/SoftwareAsAService](https://www.reddit.com/r/SoftwareAsAService/) – SaaS startup builders.
 * [r/SmallBusiness](https://www.reddit.com/r/Smallbusiness/) – General business strategy and support.
+* [Vibe Coders Club](https://www.skool.com/vibe-coders-club-7300) – Free Skool community for building apps with AI, with courses on Cursor, Codex and vibe coding skills.
 
 ---
 
