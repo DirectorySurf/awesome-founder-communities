@@ -14,6 +14,7 @@
 * [Day One](https://www.joindayone.com) – Community and accelerator for early-stage entrepreneurs.
 
 ---
+* [Feedvote](https://feedvote.app) - Public customer feedback boards, roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## 🤝 Networking & Peer Groups
 
