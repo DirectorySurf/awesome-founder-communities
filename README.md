@@ -28,6 +28,7 @@
 ## 💡 Indie Makers & Solo Founders
 
 * [WIP](https://wip.co) – Community of solo builders sharing progress daily.
+* [WhiteLabelSaaS](https://whitelabelsaas.io) – Curated B2B directory and weekly Monday digest covering 90+ white-label SaaS platforms for agency founders.
 * [Makerlog](https://getmakerlog.com) – Friendly space for product updates, streaks, and support.
 * [100 Days of No Code](https://www.100daysofnocode.com) – Build and learn no-code skills with others.
 * [MegaMaker](https://megamaker.co) – Bootstrapped business community by Justin Jackson.
